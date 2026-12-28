@@ -1,0 +1,73 @@
+interface,scene,trial,task,strict_success,lifted_success,lift_gain_m,slip_mm,rot_err_deg,peak_finger_normal_N
+Depth marks and nine synergies,floating,1,Basic lift,1,1,0.14602,12.46083,8.99314,3.95119
+Depth marks and nine synergies,floating,2,Basic lift,1,1,0.13563,13.62478,19.1062,12.65755
+Depth marks and nine synergies,floating,3,Basic lift,1,1,0.14069,7.5428,9.58724,14.0557
+Depth marks and nine synergies,floating,4,Mass and friction shift,1,1,0.14366,6.13997,12.40842,21.26153
+Depth marks and nine synergies,floating,5,Mass and friction shift,1,1,0.11734,11.05624,11.56063,112.05315
+Depth marks and nine synergies,floating,6,Mass and friction shift,1,1,0.15487,6.67879,9.72047,14.6028
+Depth marks and nine synergies,floating,7,Six-axis push,0,0,-14.78845,15026.54442,171.5599,3.19941
+Depth marks and nine synergies,floating,8,Six-axis push,0,0,-14.59994,14845.34885,60.16757,12.87435
+Depth marks and nine synergies,floating,9,Six-axis push,1,1,0.15677,3.0244,2.18495,33.77926
+Depth marks and nine synergies,floating,10,Fragile force limit,0,1,0.12664,20.67349,18.55908,8.8141
+Depth marks and nine synergies,floating,11,Fragile force limit,1,1,0.1287,15.7098,8.325,4.97067
+Depth marks and nine synergies,floating,12,Fragile force limit,0,0,0.14665,15.12488,21.85773,4.06422
+Depth marks and nine synergies,tabletop,1,Basic lift,0,0,0.0,135.39906,1.88617,2.03905
+Depth marks and nine synergies,tabletop,2,Basic lift,0,0,-0.0,139.98904,0.09201,3.29449
+Depth marks and nine synergies,tabletop,3,Basic lift,1,1,0.16372,3.87011,5.08747,26.2741
+Depth marks and nine synergies,tabletop,4,Mass and friction shift,1,1,0.14506,8.78146,9.33861,12.06349
+Depth marks and nine synergies,tabletop,5,Mass and friction shift,1,1,0.11862,3.2169,1.24444,79.87633
+Depth marks and nine synergies,tabletop,6,Mass and friction shift,0,0,-0.01224,378.35934,46.21341,1.84216
+Depth marks and nine synergies,tabletop,7,Six-axis push,0,0,0.5438,856.23278,102.72877,18.96787
+Depth marks and nine synergies,tabletop,8,Six-axis push,0,0,0.30539,578.20699,0.53686,1.60043
+Depth marks and nine synergies,tabletop,9,Six-axis push,1,1,0.11005,12.86948,11.3042,15.25681
+Depth marks and nine synergies,tabletop,10,Fragile force limit,0,0,0.08332,19.35904,25.54641,3.65033
+Depth marks and nine synergies,tabletop,11,Fragile force limit,0,0,-0.11746,108.4043,60.76383,0.0
+Depth marks and nine synergies,tabletop,12,Fragile force limit,0,0,0.0093,182.6924,56.82674,2.22862
+RGB and nine synergies,floating,1,Basic lift,1,1,0.14309,12.38017,6.8219,3.97578
+RGB and nine synergies,floating,2,Basic lift,0,0,-15.76516,15924.82504,43.34134,5.75117
+RGB and nine synergies,floating,3,Basic lift,1,1,0.14853,10.71771,11.59976,15.59381
+RGB and nine synergies,floating,4,Mass and friction shift,1,1,0.15426,7.80258,10.64332,11.54497
+RGB and nine synergies,floating,5,Mass and friction shift,0,0,-16.06935,16466.21448,146.47552,53.15639
+RGB and nine synergies,floating,6,Mass and friction shift,1,1,0.15036,6.09032,8.39595,24.16247
+RGB and nine synergies,floating,7,Six-axis push,0,0,-14.71538,14980.92013,105.54997,7.59784
+RGB and nine synergies,floating,8,Six-axis push,0,0,-14.62181,14872.00251,158.54822,11.41195
+RGB and nine synergies,floating,9,Six-axis push,1,1,0.13709,6.43092,5.36031,18.29373
+RGB and nine synergies,floating,10,Fragile force limit,1,1,0.14597,2.03648,3.85772,0.18363
+RGB and nine synergies,floating,11,Fragile force limit,0,1,0.12785,3.78245,0.85059,274.41392
+RGB and nine synergies,floating,12,Fragile force limit,0,0,0.12613,25.41866,44.57869,5.0781
+RGB and nine synergies,tabletop,1,Basic lift,0,0,0.0,135.57722,1.7862,1.9614
+RGB and nine synergies,tabletop,2,Basic lift,0,0,0.0,139.98852,0.06243,0.0
+RGB and nine synergies,tabletop,3,Basic lift,1,1,0.14304,1.26196,2.4902,10.33784
+RGB and nine synergies,tabletop,4,Mass and friction shift,0,0,-0.00151,196.49982,125.76732,4.19075
+RGB and nine synergies,tabletop,5,Mass and friction shift,0,0,0.18553,466.35843,162.28366,0.0
+RGB and nine synergies,tabletop,6,Mass and friction shift,0,0,-0.00285,344.83167,160.99678,5.54639
+RGB and nine synergies,tabletop,7,Six-axis push,0,0,0.5335,571.16868,161.15864,1.56627
+RGB and nine synergies,tabletop,8,Six-axis push,1,1,0.11006,7.38924,17.13006,353.59544
+RGB and nine synergies,tabletop,9,Six-axis push,1,1,0.10314,4.09109,3.75376,15.39533
+RGB and nine synergies,tabletop,10,Fragile force limit,0,0,0.09844,16.21138,24.7292,5.6379
+RGB and nine synergies,tabletop,11,Fragile force limit,0,0,-0.20717,153.62725,8.92747,0.0
+RGB and nine synergies,tabletop,12,Fragile force limit,0,0,-0.02585,371.19289,9.62264,2.51965
+Direct control of 22 joints,floating,1,Basic lift,0,0,0.11996,47.83008,25.36005,6.03913
+Direct control of 22 joints,floating,2,Basic lift,1,1,0.12651,15.11886,3.3038,215.38362
+Direct control of 22 joints,floating,3,Basic lift,0,0,-15.31478,15482.46894,119.94976,5.12351
+Direct control of 22 joints,floating,4,Mass and friction shift,0,0,-12.78872,12966.93885,48.05673,3.36553
+Direct control of 22 joints,floating,5,Mass and friction shift,1,1,0.12244,2.91782,3.00666,472.86132
+Direct control of 22 joints,floating,6,Mass and friction shift,0,0,-14.85666,15091.20184,176.28587,5.9612
+Direct control of 22 joints,floating,7,Six-axis push,0,0,-14.48274,14779.09388,177.45511,9.15269
+Direct control of 22 joints,floating,8,Six-axis push,0,0,-14.5289,14786.08454,72.04996,34.97167
+Direct control of 22 joints,floating,9,Six-axis push,0,0,-13.73951,13924.05929,19.8358,15.57096
+Direct control of 22 joints,floating,10,Fragile force limit,0,0,-13.29954,13491.56599,17.61933,3.65358
+Direct control of 22 joints,floating,11,Fragile force limit,0,0,-13.82274,14047.00373,79.37949,4.11753
+Direct control of 22 joints,floating,12,Fragile force limit,0,0,-14.96408,15112.88995,143.9747,2.92227
+Direct control of 22 joints,tabletop,1,Basic lift,0,0,0.0,140.31511,0.13096,4.69197
+Direct control of 22 joints,tabletop,2,Basic lift,0,0,0.0,139.30281,1.0168,5.89577
+Direct control of 22 joints,tabletop,3,Basic lift,0,0,0.1271,36.72996,48.23952,27.86361
+Direct control of 22 joints,tabletop,4,Mass and friction shift,0,0,-0.00342,180.63482,119.50051,2.63559
+Direct control of 22 joints,tabletop,5,Mass and friction shift,0,0,0.3679,398.64315,92.04141,0.0
+Direct control of 22 joints,tabletop,6,Mass and friction shift,0,0,-0.00187,408.29176,17.63015,0.0
+Direct control of 22 joints,tabletop,7,Six-axis push,0,0,-0.13569,558.92773,106.64085,0.0
+Direct control of 22 joints,tabletop,8,Six-axis push,0,0,0.24989,505.03201,122.71405,21.27487
+Direct control of 22 joints,tabletop,9,Six-axis push,0,0,0.45591,579.76342,69.31143,11.15827
+Direct control of 22 joints,tabletop,10,Fragile force limit,0,0,-0.01142,198.33904,86.58912,2.15514
+Direct control of 22 joints,tabletop,11,Fragile force limit,0,0,0.03963,147.14156,40.87159,0.0
+Direct control of 22 joints,tabletop,12,Fragile force limit,0,0,-0.00822,144.12504,14.07635,1.15907
